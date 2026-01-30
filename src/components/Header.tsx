@@ -43,7 +43,7 @@ const Header = () => {
       }`}
     >
       <nav className="container-width">
-        <div className="flex items-center justify-between h-16 md:h-20">
+        <div className="flex items-center justify-center md:justify-between h-16 md:h-20 w-full p-2 max-w-[140px] md:max-w-[200px] mx-auto drop-shadow-lg">
           {/* Brand Logo */}
           <div className="flex-shrink-0">
             <img src={Logo} width={200} height={200} className="p-2"/>
