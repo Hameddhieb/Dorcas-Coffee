@@ -15,11 +15,7 @@
 <p>RestoOne is a free, modern, and responsive React one-page template built for restaurants, cafes, bistros, and gourmet food brands. Crafted with React 18, Tailwind CSS, Vite, and TypeScript, this template is optimized for speed, SEO, and elegant UI — ideal for creating high-converting landing pages or digital menus for food businesses.</p>
 
 <h2>🔗 Live Preview & Download</h2>
-<ul>
-  <li>🚀 <a href="https://themixly.com/preview/754/react-restaurant-cafe-one-page-template/" target="_blank"> Live Demo – RestoOne Template</a></li>
-  <li>🛒 <a href="https://themixly.com/themes/react-restaurant-cafe-one-page-template/" target="_blank"> Buy Full Version – Pro Template on Themixly</a></li>
-  <li>📦 <a href="https://github.com/themixlyweb/react-restaurant-website-template" target="_blank"> Download from GitHub (Free)</a></li>
-</ul>
+
 
 <h2>🧩 Feature Comparison: GitHub Free vs Themixly Pro</h2>
 <table>
@@ -65,11 +61,6 @@
   <li>MIT License – free for personal and educational projects</li>
 </ul>
 
-<h2>📸 Screenshots</h2>
-<figure>
-  <figcaption>Includes sections like Hero, About, Menu, Chefs, Contact.</figcaption><br/>
-  <img src="https://themixly.com/wp-content/uploads/2025/06/RestoOne-Product-Detail-Image1-scaled.png" alt="RestoOne – Page Preview">
-</figure>
 
 <h2>✨ Why Choose RestoOne?</h2>
 <ul>
