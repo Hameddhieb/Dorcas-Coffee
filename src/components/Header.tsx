@@ -5,10 +5,10 @@ import Logo from "../assets/images/logo.png";
 // Navigation link configuration for easier future updates
 const NAV_ITEMS = [
   { name: "Home", href: "#home" },
-  { name: "About", href: "#" },
-  { name: "Menu", href: "#" },
-  { name: "Chefs", href: "#" },
-  { name: "Contact", href: "#" },
+  { name: "About", href: "#about" },
+  { name: "Menu", href: "https://www.scaniha.com/dorcas-coffee" },
+  { name: "Chefs", href: "#chefs" },
+  { name: "Contact", href: "#contact" },
 ];
 
 const Header = () => {

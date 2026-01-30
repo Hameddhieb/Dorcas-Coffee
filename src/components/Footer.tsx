@@ -4,9 +4,9 @@ import { Facebook, Instagram, Youtube } from 'lucide-react';
 
 // Configuration constants for easier future edits
 const SOCIAL_LINKS = [
-  { name: 'Facebook', icon: Facebook, href: '#' },
+  { name: 'Facebook', icon: Facebook, href: 'https://www.facebook.com/dorcascoffee.tn' },
   { name: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/dorcas_coffee/' },
-  { name: 'YouTube', icon: Youtube, href: '#' },
+  { name: 'YouTube', icon: Youtube, href: 'https://www.youtube.com/@dorcascoffee' },
 ];
 
 const QUICK_LINKS = [
